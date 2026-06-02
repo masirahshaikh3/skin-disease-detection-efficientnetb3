@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skin Disease Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>🧬 Skin Disease Detection</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Analyze</button>
+    </form>
+
+    {% if image_path %}
+        <img src="{{ image_path }}" class="preview">
+    {% endif %}
+
+    {% if prediction %}
+        <div class="result">
+            <h3>Prediction</h3>
+            <p>{{ prediction }}</p>
+            <span>Confidence: {{ confidence }}%</span>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html> 
