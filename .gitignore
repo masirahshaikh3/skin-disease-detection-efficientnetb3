@@ -1,10 +1,15 @@
-venv/
+# Virtual environment
 skin_env/
-__pycache__/
+
+# Dataset
 dataset/
+
+# Uploaded images
 static/uploads/
-*.keras
-*.h5
-*.pt
-*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
 .DS_Store
