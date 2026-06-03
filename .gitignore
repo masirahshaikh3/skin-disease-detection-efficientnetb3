@@ -2,4 +2,8 @@ venv/
 skin_env/
 __pycache__/
 dataset/
+*.keras
+*.h5
+*.pt
+*.pth
 .DS_Store
