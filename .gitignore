@@ -2,6 +2,7 @@ venv/
 skin_env/
 __pycache__/
 dataset/
+static/uploads/
 *.keras
 *.h5
 *.pt
